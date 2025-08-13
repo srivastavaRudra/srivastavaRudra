@@ -1,4 +1,15 @@
+<div align="center">
+<img src="https://pin.it/2939XYtBV" align="center" style="width: 100%" />
+</div>     
+# 💫 Hi 👋, I'm Rudra Srivastava
+A passionate Engineer
 
+Email Me 👉 ✉️ **rudrasrivastava004@gmail.com.com** For Project or Anything Else. 😊😊
+
+- 🔭 **I’m currently working on my skills**
+- 🌱 **I’m currently learning python libraries**
+- 💬 **Ask me about how ro create basic dasboards**
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/srivastava_rudra_001) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rudrasrivastava004@gmail.com) 
 
@@ -9,8 +20,11 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=srivastavaRudra&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=srivastavaRudra&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=srivastavaRudra&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
