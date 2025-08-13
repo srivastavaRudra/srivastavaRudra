@@ -1,7 +1,5 @@
-<div align="center">
-<img src="https://pin.it/2939XYtBV" align="center" style="width: 100%" />
-</div>     
-# 💫 Hi 👋, I'm Rudra Srivastava
+     
+ 💫 Hi 👋, I'm Rudra Srivastava
 A passionate Engineer
 
 Email Me 👉 ✉️ **rudrasrivastava004@gmail.com.com** For Project or Anything Else. 😊😊
